@@ -1,0 +1,27 @@
+{
+  "jsonrpc": "2.0",
+  "id": 6,
+  "method": "tools/call",
+  "params": {
+    "name": "place_order",
+    "arguments": {
+      "product_id": 42,
+      "quantity": 1
+    },
+    "_meta": {
+      "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+      "io.modelcontextprotocol/clientCapabilities": {
+        "elicitation": {}
+      }
+    },
+    "inputResponses": {
+      "__main__:ask_the_user": {
+        "action": "accept",
+        "content": {
+          "confirm": true
+        }
+      }
+    },
+    "requestState": "v1.G7yVXI4X89FUIrY2d2yO1MyPeSmieWdXpysCrxCLJGtLTqqpYSFMsVZoTzHLd1hybIwZqrHTym1vhk9_0zyWNVlGuV1kEIUmswVY2kMVY2IyiuK21uVu3JWYagjkpmeXqCJLt_1-9-X8TLDVHulf-09KXg20goDyb5G_asb6yz7PYAfSkjsgAs5xhwwZYRD150tCWNHWSMCNQ52BZx7qbIJpp3LooDu6zpLk3g-Ly1F-3xeUSatJcFrVw9KkHi-dgbzSpt-zQ8ZuHdYVLL-1QUocjRbQawUXq-el1AjkDzKG-lXIX0zdi41Gh6Ig_m8ZZlYOfvvq1D2GKtiKcywytWp-gsao"
+  }
+}
